@@ -1,0 +1,2 @@
+var coord_key = string(obj_procedural_generation.current_room[0])+","+string(obj_procedural_generation.current_room[1])//get key of current room
+obj_procedural_generation.room_data[$ coord_key].completed=true;

@@ -1,0 +1,2 @@
+func=undefined;
+ran=false;

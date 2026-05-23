@@ -1,0 +1,1 @@
+surface_resize(application_surface, camera_get_view_width(obj_camera.camera), camera_get_view_height(obj_camera.camera));

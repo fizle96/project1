@@ -1,0 +1,11 @@
+texts=["tesqqweqwe qwe wqe qwe t","test2345"]
+text_current=0;
+char_current =0;
+string_current="";
+face_x=8;
+face_y=64;
+dialog_active=false;
+face=-1;
+text_x=100;
+text_y=100;
+text_spd=1;

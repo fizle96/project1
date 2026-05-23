@@ -1,0 +1,23 @@
+/*
+cutscene_start();
+cutscene_add(function(){cutscene_camera_set_pos(obj_player.x-obj_camera.cam_width/2,obj_player.y-obj_camera.cam_height/2)});
+cutscene_add(function(){cutscene_create_actor(spr_enemy_dummy,"Instances",obj_player.x+16*8,obj_player.y,"Guy")});
+cutscene_add(function(){set_sprite(obj_player,spr_player_deactivated)});
+cutscene_add(function(){cutscene_wait(120)});
+cutscene_add(function(){start_dialog(["*Initializing System Architecture"],spr_dialog_none)});
+cutscene_add(function(){start_dialog(["What the hell was that?","Is anyone there?"],spr_dialog_none)});
+cutscene_add(function(){start_dialog(["*Manual input required"],spr_dialog_none)});
+cutscene_add(function(){cutscene_wait(120)});
+cutscene_add(function(){start_dialog(["..."],spr_dialog_none)});
+cutscene_add(function(){cutscene_wait(60)});
+cutscene_add(function(){move_to(actors[$ "Guy"].identifier,obj_player.x+32,obj_player.y,1.3)});
+cutscene_add(function(){cutscene_wait(60)});
+cutscene_add(function(){set_sprite(obj_player,spr_player_hurt)});
+cutscene_add(function(){start_dialog(["System initialized. ","Damage report: Speech module: 0%, Feedback module: 75%, Movement module: Unable to process status"],spr_dialog_none)});
+cutscene_add(function(){move_to(obj_player,obj_player.xstart+16,obj_player.ystart+8,1.5)});
+cutscene_add(function(){set_sprite(obj_player,spr_player)});
+cutscene_add(function(){screen_shake(3,60)});
+cutscene_add(function(){start_dialog(["Movement attempt nº 1:"],spr_dialog_none)});
+cutscene_add(function(){start_dialog(["Movement attempt nº 1 failed."],spr_dialog_none)});
+cutscene_add(function(){cutscene_camera_set_pos(0,0)});
+cutscene_add(function(){cutscene_end()});

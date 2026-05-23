@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"item_function",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"item_function",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

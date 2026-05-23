@@ -1,0 +1,15 @@
+state = "IDLE"
+total_hp=0;
+hp = 0;
+hsp = 0;
+vsp = 0;
+bullet = noone;
+hurt_spr = spr_enemy_dummy_hurt;
+spr=spr_enemy_dummy;
+var layid = layer_get_id("lyr_solids2");
+var mapid = layer_tilemap_get_id(layid)
+wall = [obj_wall,mapid,obj_warp];
+can_dmg = true;
+player=obj_player;
+spd = 0;
+dmg = 4;
